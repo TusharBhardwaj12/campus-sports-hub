@@ -1,0 +1,23 @@
+@startuml
+left to right direction
+actor Member
+actor Staff
+actor Administrator
+rectangle "Campus Sports Hub" {
+ usecase "Sign in / manage profile" as UC1
+ usecase "Browse equipment & facilities" as UC2
+ usecase "Reserve equipment" as UC3
+ usecase "Book facility" as UC4
+ usecase "Issue / return item" as UC5
+ usecase "Manage catalogue & users" as UC6
+ usecase "Review reports" as UC7
+}
+Member --> UC1
+Member --> UC2
+Member --> UC3
+Member --> UC4
+Staff --> UC5
+Staff --> UC2
+Administrator --> UC6
+Administrator --> UC7
+@enduml
